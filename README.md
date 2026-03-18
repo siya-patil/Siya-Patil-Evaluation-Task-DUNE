@@ -1,4 +1,4 @@
-# Storage Designs Performance Evaluation
+# Storage Designs Performance Analysis
 
 This project simulates simplified storage designs to investigate file I/O system performance. By evaluating three distinct data layouts, we analyze how the granularity of storage affects execution time, system call frequency, and hardware resource utilization.
 
